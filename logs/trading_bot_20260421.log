@@ -1,0 +1,57 @@
+2026-04-21 23:16:27 | INFO     | trading_bot.orders | Placing BUY MARKET order | symbol=BTCUSDT | qty=0.01 | price=None | stop_price=None
+2026-04-21 23:16:27 | DEBUG    | trading_bot.client | API REQUEST  | POST /fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1776793587774, 'signature': 'a8b5c4674c0e5aed65dcb1cb122c106f26553378d12afa5f7f699c6c0bf2546d'}
+2026-04-21 23:16:28 | DEBUG    | trading_bot.client | API RESPONSE | status=401 | body={"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2026-04-21 23:16:28 | ERROR    | trading_bot.client | API error | code=-2015 | msg=Invalid API-key, IP, or permissions for action
+2026-04-21 23:16:28 | ERROR    | trading_bot.cli | Order placement failed (API error): Binance API error [-2015]: Invalid API-key, IP, or permissions for action
+2026-04-21 23:16:29 | INFO     | trading_bot.orders | Placing SELL LIMIT order | symbol=BTCUSDT | qty=0.01 | price=60000.0 | stop_price=None
+2026-04-21 23:16:29 | DEBUG    | trading_bot.client | API REQUEST  | POST /fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 60000.0, 'timeInForce': 'GTC', 'timestamp': 1776793589388, 'signature': '4f474e0c4b88c4a62c62722227fcfed0e0699544aca07284dd6219c960df31bb'}
+2026-04-21 23:16:29 | DEBUG    | trading_bot.client | API RESPONSE | status=401 | body={"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2026-04-21 23:16:29 | ERROR    | trading_bot.client | API error | code=-2015 | msg=Invalid API-key, IP, or permissions for action
+2026-04-21 23:16:29 | ERROR    | trading_bot.cli | Order placement failed (API error): Binance API error [-2015]: Invalid API-key, IP, or permissions for action
+2026-04-21 23:16:30 | WARNING  | trading_bot.cli | Validation failed: Price is required for STOP_MARKET orders.
+2026-04-21 23:21:25 | INFO     | trading_bot.orders | Placing BUY MARKET order | symbol=BTCUSDT | qty=0.01 | price=None | stop_price=None
+2026-04-21 23:21:25 | DEBUG    | trading_bot.client | API REQUEST  | POST /fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1776793885122, 'signature': '7924658b40a2e0e195dda3eaadf0cf6a40a1fe12a9b1c3ab535cd793c71a11c7'}
+2026-04-21 23:21:25 | DEBUG    | trading_bot.client | API RESPONSE | status=401 | body={"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2026-04-21 23:21:25 | ERROR    | trading_bot.client | API error | code=-2015 | msg=Invalid API-key, IP, or permissions for action
+2026-04-21 23:21:25 | ERROR    | trading_bot.cli | Order placement failed (API error): Binance API error [-2015]: Invalid API-key, IP, or permissions for action
+2026-04-21 23:24:37 | INFO     | trading_bot.orders | Placing BUY MARKET order | symbol=BTCUSDT | qty=0.01 | price=None | stop_price=None
+2026-04-21 23:24:37 | DEBUG    | trading_bot.client | API REQUEST  | POST /fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1776794077861, 'signature': 'ad23d18c041724c0598496546bf1a08dd60be90944900972da9d2dac1b39a680'}
+2026-04-21 23:24:38 | DEBUG    | trading_bot.client | API RESPONSE | status=401 | body={"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2026-04-21 23:24:38 | ERROR    | trading_bot.client | API error | code=-2015 | msg=Invalid API-key, IP, or permissions for action
+2026-04-21 23:24:38 | ERROR    | trading_bot.cli | Order placement failed (API error): Binance API error [-2015]: Invalid API-key, IP, or permissions for action
+2026-04-21 23:27:31 | INFO     | trading_bot.orders | Placing BUY MARKET order | symbol=BTCUSDT | qty=0.01 | price=None | stop_price=None
+2026-04-21 23:27:31 | DEBUG    | trading_bot.client | API REQUEST  | POST /fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1776794251448, 'signature': '5691fb6f1970bdca59ce16173eb42c5ebf300d7bb954a0da44ec094b670125dc'}
+2026-04-21 23:27:31 | DEBUG    | trading_bot.client | API RESPONSE | status=401 | body={"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2026-04-21 23:27:31 | ERROR    | trading_bot.client | API error | code=-2015 | msg=Invalid API-key, IP, or permissions for action
+2026-04-21 23:27:31 | ERROR    | trading_bot.cli | Order placement failed (API error): Binance API error [-2015]: Invalid API-key, IP, or permissions for action
+2026-04-21 23:28:55 | INFO     | trading_bot.orders | Placing BUY MARKET order | symbol=BTCUSDT | qty=0.01 | price=None | stop_price=None
+2026-04-21 23:28:55 | DEBUG    | trading_bot.client | API REQUEST  | POST /fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1776794335536, 'signature': 'c7ff1e7986da914307fba57f1888baff98f15d660c891f5a672d04ab7b9bce57'}
+2026-04-21 23:28:55 | DEBUG    | trading_bot.client | API RESPONSE | status=401 | body={"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2026-04-21 23:28:55 | ERROR    | trading_bot.client | API error | code=-2015 | msg=Invalid API-key, IP, or permissions for action
+2026-04-21 23:28:55 | ERROR    | trading_bot.cli | Order placement failed (API error): Binance API error [-2015]: Invalid API-key, IP, or permissions for action
+2026-04-21 23:29:17 | ERROR    | trading_bot.cli | Missing API credentials. Aborting.
+2026-04-21 23:29:33 | INFO     | trading_bot.orders | Placing BUY MARKET order | symbol=BTCUSDT | qty=0.01 | price=None | stop_price=None
+2026-04-21 23:29:33 | DEBUG    | trading_bot.client | API REQUEST  | POST /fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1776794373368, 'signature': '0d1ab4e3f0b1fc37fd43f466a3eaed46e8b9bbc1b9b953778afc060318626541'}
+2026-04-21 23:29:33 | DEBUG    | trading_bot.client | API RESPONSE | status=401 | body={"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2026-04-21 23:29:33 | ERROR    | trading_bot.client | API error | code=-2015 | msg=Invalid API-key, IP, or permissions for action
+2026-04-21 23:29:33 | ERROR    | trading_bot.cli | Order placement failed (API error): Binance API error [-2015]: Invalid API-key, IP, or permissions for action
+2026-04-21 23:33:15 | INFO     | trading_bot.orders | Placing BUY MARKET order | symbol=BTCUSDT | qty=0.01 | price=None | stop_price=None
+2026-04-21 23:33:15 | DEBUG    | trading_bot.client | API REQUEST  | POST /fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1776794595186, 'signature': '9165eca35597a78b3f048cc1e869061cfcc3ed59930ddebb093bee5b4373461a'}
+2026-04-21 23:33:15 | DEBUG    | trading_bot.client | API RESPONSE | status=401 | body={"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2026-04-21 23:33:15 | ERROR    | trading_bot.client | API error | code=-2015 | msg=Invalid API-key, IP, or permissions for action
+2026-04-21 23:33:15 | ERROR    | trading_bot.cli | Order placement failed (API error): Binance API error [-2015]: Invalid API-key, IP, or permissions for action
+2026-04-21 23:34:25 | INFO     | trading_bot.orders | Placing BUY MARKET order | symbol=BTCUSDT | qty=0.01 | price=None | stop_price=None
+2026-04-21 23:34:25 | DEBUG    | trading_bot.client | API REQUEST  | POST /fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1776794665584, 'signature': '7e5ad78dca0911f054b9f76b9b72660665aadb8d228d0ed65ea2030c845461f4'}
+2026-04-21 23:34:25 | DEBUG    | trading_bot.client | API RESPONSE | status=401 | body={"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2026-04-21 23:34:25 | ERROR    | trading_bot.client | API error | code=-2015 | msg=Invalid API-key, IP, or permissions for action
+2026-04-21 23:34:25 | ERROR    | trading_bot.cli | Order placement failed (API error): Binance API error [-2015]: Invalid API-key, IP, or permissions for action
+2026-04-21 23:37:13 | INFO     | trading_bot.orders | Placing BUY MARKET order | symbol=BTCUSDT | qty=0.01 | price=None | stop_price=None
+2026-04-21 23:37:13 | DEBUG    | trading_bot.client | API REQUEST  | POST /fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1776794833500, 'signature': 'cfaedcb0fb5246286184f33fbd98cd5116987a408289480037deca9670a004cd'}
+2026-04-21 23:37:13 | DEBUG    | trading_bot.client | API RESPONSE | status=401 | body={"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2026-04-21 23:37:13 | ERROR    | trading_bot.client | API error | code=-2015 | msg=Invalid API-key, IP, or permissions for action
+2026-04-21 23:37:13 | ERROR    | trading_bot.cli | Order placement failed (API error): Binance API error [-2015]: Invalid API-key, IP, or permissions for action
+2026-04-21 23:51:07 | INFO     | trading_bot.orders | Placing BUY MARKET order | symbol=BTCUSDT | qty=0.01 | price=None | stop_price=None
+2026-04-21 23:51:07 | DEBUG    | trading_bot.client | API REQUEST  | POST /fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1776795667635, 'signature': '1728d629f61e62d7e3c9157d581a63329dc7e0c95b452943f36b879b5c6d7d0d'}
+2026-04-21 23:51:07 | DEBUG    | trading_bot.client | API RESPONSE | status=401 | body={"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2026-04-21 23:51:07 | ERROR    | trading_bot.client | API error | code=-2015 | msg=Invalid API-key, IP, or permissions for action
+2026-04-21 23:51:07 | ERROR    | trading_bot.cli | Order placement failed (API error): Binance API error [-2015]: Invalid API-key, IP, or permissions for action
